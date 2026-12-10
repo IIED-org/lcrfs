@@ -21,6 +21,7 @@
         "drupal/autologout": "^2.0",
         "drupal/captcha": "^2.0",
         "drupal/captcha_keypad": "^2.0",
+        "drupal/coffee": "^2.0",
         "drupal/config_split": "^2.0",
         "drupal/contact_block": "^2.0",
         "drupal/core-composer-scaffold": "^11.2",
