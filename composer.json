@@ -69,6 +69,7 @@
         "drupal/varnish_purge": "^2.3",
         "drupal/views_bulk_edit": "^3.0",
         "drupal/views_bulk_operations": "^4.4",
+        "drupal/webform": "^6.3",
         "drush/drush": "^13"
     },
     "conflict": {
