@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "37f92adc793cc09a94c98286ada2be4a",
+    "content-hash": "a1b13b018075227fcbe893878283ea10",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -3692,44 +3692,6 @@
             "time": "2025-06-10T11:21:54+00:00"
         },
         {
-            "name": "drupal/drupal_cms_events",
-            "version": "1.1.3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_events.git",
-                "reference": "91f62d3d71203dd48eb63f630a1471fde0deb85f"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_events/repository/archive.zip?sha=91f62d3d71203dd48eb63f630a1471fde0deb85f",
-                "reference": "91f62d3d71203dd48eb63f630a1471fde0deb85f",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/add_content_by_bundle": "^1.2.2",
-                "drupal/address": "^2",
-                "drupal/addtocal_augment": "^1.2.3",
-                "drupal/core": "^10.4 || ^11",
-                "drupal/drupal_cms_page": "~1.1.0",
-                "drupal/drupal_cms_privacy_basic": "~1.1.0",
-                "drupal/geocoder": "^4.10",
-                "drupal/geofield": "^1.47",
-                "drupal/leaflet": "^10.2.33",
-                "drupal/smart_date": "^4.2.1",
-                "geocoder-php/nominatim-provider": "^5.7"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Adds an event content type and listing page.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_events/-/tree/1.1.3"
-            },
-            "time": "2025-06-10T11:21:54+00:00"
-        },
-        {
             "name": "drupal/drupal_cms_forms",
             "version": "1.1.3",
             "source": {
@@ -5284,31 +5246,32 @@
         },
         {
             "name": "drupal/geofield",
-            "version": "1.67.0",
+            "version": "10.3.7",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/geofield.git",
-                "reference": "8.x-1.67"
+                "reference": "10.3.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/geofield-8.x-1.67.zip",
-                "reference": "8.x-1.67",
-                "shasum": "c73bf312f3244be23d05caa57086f44310b0b4df"
+                "url": "https://ftp.drupal.org/files/projects/geofield-10.3.7.zip",
+                "reference": "10.3.7",
+                "shasum": "0a0aa0361116af4c594fe34143887767e53ac883"
             },
             "require": {
-                "drupal/core": "^9 || ^10 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "itamair/geophp": "^1.6"
             },
             "require-dev": {
                 "drupal/diff": "^1.3",
-                "drupal/feeds": "^3.0@beta"
+                "drupal/feeds": "^3.2",
+                "drupal/jsonapi_extras": "^3.28"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.67",
-                    "datestamp": "1768051870",
+                    "version": "10.3.7",
+                    "datestamp": "1796582210",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5338,11 +5301,16 @@
             ],
             "description": "Stores geographic and location data (points, lines, and polygons).",
             "homepage": "https://www.drupal.org/project/geofield",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/geofield",
                 "issues": "https://www.drupal.org/project/issues/geofield",
                 "irc": "irc://irc.freenode.org/drupal-contribute"
-            }
+            },
+            "published-time": "2026-12-06T18:36:28+00:00"
         },
         {
             "name": "drupal/gin",
@@ -10160,7 +10128,8 @@
                 "issues": "https://github.com/itamair/geoPHP/issues",
                 "source": "https://github.com/itamair/geoPHP/tree/1.12"
             },
-            "time": "2026-04-02T10:02:52+00:00"
+            "time": "2026-04-02T10:02:52+00:00",
+            "published-time": "2026-04-02T10:03:23+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
